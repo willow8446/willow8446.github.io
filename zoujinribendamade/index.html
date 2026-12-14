@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本大妈_日本大妈生活观察_日本大妈日常图鉴</title>
+<meta name="description" content="日本大妈社区观察站，记录日本大妈在菜市场、社区活动、家庭厨房与旅行中的生活方式与真实故事，呈现日本大妈日常图鉴。">
+<meta name="keywords" content="日本大妈,日本大妈生活观察,日本大妈日常图鉴,日本社区文化">
+<link rel="canonical" href="https://example.com/ribendama">
+<meta property="og:title" content="日本大妈_日本大妈生活观察_日本大妈日常图鉴">
+<meta property="og:description" content="日本大妈社区观察站，记录日本大妈在菜市场、社区活动、家庭厨房与旅行中的生活方式与真实故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日本大妈社区观察站",
+  "url": "https://example.com/ribendama",
+  "description": "日本大妈生活观察与日常图鉴，记录日本大妈在菜市场、社区活动、家庭厨房与旅行中的真实生活方式。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日本大妈社区观察站"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#c2413f;
+  --brand-dark:#8f2a2f;
+  --brand-soft:#f7e6e3;
+  --ink:#242326;
+  --ink-2:#4a4850;
+  --line:#e6e0dc;
+  --bg:#fbf8f6;
+  --card:#ffffff;
+  --mint:#2f6f63;
+  --gold:#b8842c;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(36,35,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand-dark);
+  letter-spacing:.04em;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#f4a49b,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(194,65,63,.28);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+  transition:.2s;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-dark)}
+.site-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-2);transition:.2s;
+}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.site-nav a:focus-visible{background:var(--brand-soft)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  padding:3.2rem 0 2.4rem;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(194,65,63,.13),transparent 62%),
+    radial-gradient(700px 380px at 8% 110%,rgba(47,111,99,.12),transparent 60%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  font-weight:700;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.05rem);
+  color:var(--ink);margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.35rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(194,65,63,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;transform:rotate(.6deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;
+  padding-top:1.6rem;border-top:1px dashed var(--line);
+}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* section base */
+.section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:46rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--ink);position:relative;padding-left:.9rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:5px;border-radius:4px;background:var(--brand);
+}
+.section-head p{color:var(--ink-2);margin-top:.6rem}
+.bg-alt{background:linear-gradient(180deg,#fff 0%,#fdfaf8 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e2c9c6}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+  border:1px solid rgba(194,65,63,.18);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;color:var(--ink)}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7d7a82}
+.actions{display:flex;gap:.5rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.24rem .62rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on .heart{transform:scale(1.15)}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(194,65,63,.22)}
+.search-wrap{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  font-family:inherit;min-width:12rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(194,65,63,.12);outline:none}
+.empty-tip{
+  display:none;text-align:center;padding:2.2rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.65rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;margin-top:.18rem;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.4rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),rgba(194,65,63,.12))}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{font-size:1.02rem;margin-bottom:.3rem}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+.tl-date{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.05em}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#d97a63);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.quote-band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.85rem)}
+.quote-band p{color:rgba(255,255,255,.9)}
+.quote-band .qmark{font-size:2.6rem;line-height:1;opacity:.5}
+.quote-band img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;transition:.2s;
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.faq-q .ico{flex:none;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1.05rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* subscribe */
+.subscribe{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 12rem;border:1px solid var(--line);border-radius:999px;padding:.7rem 1.1rem;
+  font-size:.92rem;font-family:inherit;
+}
+.subscribe input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(194,65,63,.12)}
+.form-msg{font-size:.85rem;color:var(--mint);min-height:1.4em;margin-top:.5rem}
+
+/* footer */
+.site-footer{background:#2b2a2e;color:#cfcbd2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:.8rem}
+.site-footer a{color:#cfcbd2;font-size:.9rem;display:block;padding:.16rem 0;transition:.2s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;color:#a8a4ae}
+.footer-bottom{
+  border-top:1px solid #3d3b42;margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#94909a;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#2b2a2e;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(36,35,38,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(12px);transition:.25s;max-height:88vh;overflow:auto;
+}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+.back-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none}
+  .quote-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.7rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .8rem;border-radius:10px}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .split,.subscribe{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.9rem}
+  .section{padding:2.4rem 0}
+  .quote-band{padding:1.8rem 1.4rem}
+  .subscribe{padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-wrap{width:100%;margin-left:0}
+  .search-wrap input{flex:1 1 auto;min-width:0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="日本大妈 首页">
+      <span class="mark" aria-hidden="true">大</span>
+      <span>日本大妈</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#stories">日常图鉴</a></li>
+        <li><a href="#kitchen">厨房手记</a></li>
+        <li><a href="#community">社区观察</a></li>
+        <li><a href="#travel">旅途见闻</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">日 本 大 妈 生 活 观 察 站</span>
+          <h1>走近<em>日本大妈</em>的日常：菜市场、社区与厨房里的生活智慧</h1>
+          <p class="lead">日本大妈并非单一的标签。她们中有清晨在商店街挑选当日鲜鱼的主妇，有在公民馆排练合唱的社区骨干，也有背着双肩包独自乘新干线旅行的退休教师。这里用第一手观察记录日本大妈的日常图鉴，呈现她们如何把寻常日子过得有章法、有温度。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#stories">查看日常图鉴 →</a>
+            <a class="btn btn-ghost" href="#community">社区观察</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>12</b><span>座城市走访记录</span></div>
+            <div class="stat"><b>86</b><span>位日本大妈访谈</span></div>
+            <div class="stat"><b>2026</b><span>年度更新进行中</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1546156929-a4c0ac411f47?auto=format&fit=crop&w=900&q=70" alt="日本大妈在商店街挑选食材，日本大妈日常图鉴实拍" loading="eager" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <h2>日本大妈日常图鉴</h2>
+        <p>从清晨的商店街到傍晚的社区浴场，日本大妈的一天被安排得井井有条。以下六则观察手记，记录她们在不同场景里的选择与坚持。可按标签筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="市集">市集</button>
+        <button class="chip" data-filter="社区">社区</button>
+        <button class="chip" data-filter="厨房">厨房</button>
+        <button class="chip" data-filter="旅行">旅行</button>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索日本大妈故事…" aria-label="搜索日本大妈相关内容">
+        </div>
+      </div>
+
+      <div class="grid g-3" id="storyGrid">
+        <article class="card" data-tag="市集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=70" alt="日本大妈在早市摊位前挑选新鲜蔬菜，日本大妈日常图鉴" loading="lazy" width="700" height="438">
+            <span class="tag">市集</span>
+          </div>
+          <div class="card-body">
+            <h3>六点半的早市：日本大妈的挑菜逻辑</h3>
+            <p>她们很少一次买足，更愿意每天走一趟。清晨的商店街，日本大妈用手颠一颠萝卜的重量，问一句当天的产地，才决定要不要多买一把青菜。</p>
+            <div class="card-meta">
+              <span>11-28 观察手记</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false"><span class="heart">♡</span><span class="num">128</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社区">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="日本大妈在社区公民馆参加活动交流，日本大妈生活观察" loading="lazy" width="700" height="438">
+            <span class="tag">社区</span>
+          </div>
+          <div class="card-body">
+            <h3>公民馆里的合唱团：日本大妈的第二客厅</h3>
+            <p>每周二上午，公民馆的活动室都会被谱架和小提琴占满。对许多日本大妈来说，这里不只是练声的地方，更是互相照应、交换信息的社群网络。</p>
+            <div class="card-meta">
+              <span>11-22 观察手记</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false"><span class="heart">♡</span><span class="num">96</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="厨房">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="日本大妈在家庭厨房制作煮物料理，日本大妈厨房手记" loading="lazy" width="700" height="438">
+            <span class="tag">厨房</span>
+          </div>
+          <div class="card-body">
+            <h3>无油煮物与一汁一菜：日本大妈的厨房秩序</h3>
+            <p>冰箱门内侧贴着一周菜单，冷冻室分装好的高汤块排成一列。她们相信，先把汤底备好，一餐的骨架就稳了，剩下的只是临门几步。</p>
+            <div class="card-meta">
+              <span>11-19 观察手记</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false"><span class="heart">♡</span><span class="num">215</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="旅行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=700&q=70" alt="日本大妈背着双肩包乘坐列车游览风景，日本大妈旅行图鉴" loading="lazy" width="700" height="438">
+            <span class="tag">旅行</span>
+          </div>
+          <div class="card-body">
+            <h3>一个人的慢旅行：日本大妈的铁道时刻表</h3>
+            <p>她们习惯把行程写在纸质笔记本上，标注每个换乘站的站台号。比起赶景点，日本大妈更在意沿途某家小店的味噌汤是否合口。</p>
+            <div class="card-meta">
+              <span>11-14 观察手记</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false"><span class="heart">♡</span><span class="num">173</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社区">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=70" alt="日本大妈在社区活动室整理手工材料，日本大妈社区观察" loading="lazy" width="700" height="438">
+            <span class="tag">社区</span>
+          </div>
+          <div class="card-body">
+            <h3>手工小组与防犯巡逻：社区里的隐形组织力</h3>
+            <p>编织、拼布、纸艺，活动室每周轮换主题。日本大妈把这些兴趣小组同时当作信息交换站，谁家需要搭把手，消息传得比公告栏还快。</p>
+            <div class="card-meta">
+              <span>11-08 观察手记</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false"><span class="heart">♡</span><span class="num">84</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="厨房">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="日本大妈摆盘的便当与配菜，日本大妈日常饮食记录" loading="lazy" width="700" height="438">
+            <span class="tag">厨房</span>
+          </div>
+          <div class="card-body">
+            <h3>便当配色学：五色五味里的克制美学</h3>
+            <p>红黄绿白褐，五色尽量齐备，分量却保持克制。日本大妈说，便当盒的空隙要留给呼吸，装得太满反而失了滋味，这话也常被用来讲生活。</p>
+            <div class="card-meta">
+              <span>11-03 观察手记</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false"><span class="heart">♡</span><span class="num">142</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的日本大妈故事，换个关键词试试。</div>
+    </div>
+  </section>
+
+  <section class="section bg-alt" id="kitchen">
+    <div class="container">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="日本大妈在厨房准备家常料理，日本大妈厨房手记" loading="lazy" width="800" height="640">
+        </figure>
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <h2>厨房手记：日本大妈的四季餐桌</h2>
+            <p>日本大妈的厨房往往不大，却安排得极有层次。她们不追求复杂技法，更看重时令与搭配的稳定感。</p>
+          </div>
+          <ul class="checklist">
+            <li>春季以竹笋、油菜、蛤蜊为主，鲜味来自高汤而非油脂。</li>
+            <li>夏季偏爱冷素面、茄子与秋葵，调味用醋与梅干提神。</li>
+            <li>秋季的栗子饭、烤秋刀鱼是固定节目，日本大妈常说“秋天要吃得踏实”。</li>
+            <li>冬季的锅物与炖菜，汤底多在前一晚备好，分装冷冻以节省清晨时间。</li>
+          </ul>
+          <p style="margin-top:1.1rem;color:var(--ink-2)">在访谈中，多位日本大妈都提到同一条原则：食材要买当季的，调味要按家里的口味调，不必照搬食谱。这种务实的厨房哲学，正是日本大妈生活观察里最动人的部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="container">
+      <div class="section-head">
+        <h2>社区观察：日本大妈如何维系邻里网络</h2>
+        <p>在日本的城市与近郊，日本大妈是社区关系中最活跃的一环。她们的组织方式低调，却极为有效。</p>
+      </div>
+      <div class="grid g-2">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-date">06:30</span>
+            <h3>清晨的清扫与打招呼</h3>
+            <p>门前一米范围自己清扫，是许多日本大妈默认的规则。一句“早上好”常常成为邻里关系的第一道确认。</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">10:00</span>
+            <h3>公民馆与兴趣小组</h3>
+            <p>合唱、书法、园艺、手工，活动室轮换使用。日本大妈在小组中既是参与者，也承担考勤、收费、联络的琐碎事务。</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">15:00</span>
+            <h3>儿童接送与守望</h3>
+            <p>放学时段的社区守望，多由日本大妈自发轮值。她们熟悉每个孩子住哪一栋，也记得谁家的门铃按不响。</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">19:00</span>
+            <h3>防犯巡逻与信息传递</h3>
+            <p>夜间巡逻往往两两成组。回程后在路边聊几句，哪个路口灯坏了、哪家店铺换了招牌，第二天便传遍整个小组。</p>
+          </div>
+        </div>
+        <div>
+          <figure style="border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin-bottom:1.5rem">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="日本大妈在社区活动中合影交流，日本大妈社区观察" loading="lazy" width="800" height="533">
+          </figure>
+          <p style="color:var(--ink-2)">社区观察中最常听到的一句话是：“一个人做不成，大家一起就能做。”日本大妈并不把社区事务看作额外负担，而视为生活的一部分。她们用固定的时间表、明确的分工和持续的寒暄，把邻里关系维系得相当稳固。</p>
+          <p style="color:var(--ink-2)">这种网络也在变化。年轻家庭减少，独居老人增多，日本大妈开始把更多精力放在探访与协助上。她们常说，社区不是建筑物，而是记得彼此名字的人。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-alt" id="travel">
+    <div class="container">
+      <div class="section-head">
+        <h2>旅途见闻：日本大妈的慢旅行方式</h2>
+        <p>退休金不高、时间充裕、行动力强。不少日本大妈把旅行安排成一年数次的短途行程，追求的不是打卡数量，而是重复的安心感。</p>
+      </div>
+      <div class="grid g-4">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=70" alt="日本大妈在温泉旅馆休息的旅途场景，日本大妈旅行见闻" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>温泉旅馆的一晚</h3>
+            <p>提前一个月预订、指定和室、晚间八点前用完餐。日本大妈看重的是流程的稳妥，而不是新奇。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=600&q=70" alt="日本大妈在车站查看时刻表，日本大妈慢旅行记录" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>纸质时刻表的信任</h3>
+            <p>手机查得到，却仍愿意提前抄一份。日本大妈说，写在纸上的时间不会没电，也不会跳广告。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=600&q=70" alt="日本大妈在地方小店用餐的旅行见闻，日本大妈生活观察" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>地方小店的安心感</h3>
+            <p>比起网红店，她们更愿意走进门口摆着盆栽的旧式食堂，点一份定食，和店主聊两句天气。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533050487297-09b450131914?auto=format&fit=crop&w=600&q=70" alt="日本大妈带特产伴手礼回家，日本大妈日常图鉴" loading="lazy" width="600" height="375">
+          </div>
+          <div class="card-body">
+            <h3>伴手礼的分配清单</h3>
+            <p>出发前就列好名单：邻居、小组同伴、孙辈。日本大妈说，旅行的一半乐趣，是回来分发那些小点心。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="quote-band">
+        <div>
+          <div class="qmark" aria-hidden="true">“</div>
+          <h2>“日子不用热闹，只要每天都有点盼头。”</h2>
+          <p>这是访谈中被反复提到的一句话。日本大妈的生活智慧，往往不在宏大的道理里，而在重复了几十年的小习惯中：按时吃饭、认真收拾、记得问候、留一点时间给自己。</p>
+          <p>我们记录日本大妈，并非为了给她们贴标签，而是希望看见一种被忽视的生活能力——把有限条件安排得妥帖，并在其中找到踏实的快乐。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=70" alt="日本大妈在庭院里整理花草的生活场景，日本大妈日常图鉴" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于日本大妈的常见问答</h2>
+        <p>以下问题来自读者留言与访谈现场的高频疑问，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本大妈在社区中主要承担哪些角色？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>通常是多重角色叠加：兴趣小组成员、活动室协调人、儿童上下学守望者、邻里信息中转站。她们的组织方式依赖固定时间与口头联络，效率往往高于正式流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么日本大妈的饮食看起来清淡却有味道？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>关键在高汤与发酵调味。柴鱼昆布高汤、味噌、酱油、米醋构成基本底味，减少油量后仍能保持层次。日本大妈习惯提前备汤、分装使用，这让清淡与效率可以兼得。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本大妈的慢旅行和年轻人的旅行有何不同？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>更重视行程的确定性与舒适度：提前预订、选择熟悉线路、留出休息时间。她们往往重复前往同一片温泉区和同一家小店，把旅行变成一种可以预期的日常延伸。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本大妈如何看待智能手机与线上购物？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>态度务实。多数日本大妈会用手机拍照、看天气、查路线，也会用线上超市补货；但她们仍然保留纸质笔记本、手写菜单和在商店街当面挑选的习惯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">年轻人可以从日本大妈身上学到什么？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>至少三点：把日常事务流程化，减少每天决策消耗；建立稳定的邻里与朋友联系；在预算内安排让自己期待的小事。这些习惯看起来朴素，却能显著提高生活的稳定感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="subscribe">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 style="font-size:clamp(1.25rem,2.4vw,1.7rem)">订阅日本大妈观察周报</h2>
+          <p style="color:var(--ink-2)">每周一封邮件，包含新的日本大妈日常图鉴、社区观察手记与厨房笔记，不定期附上访谈中的生活小技巧。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱">
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>日本大妈社区观察站</h4>
+        <p>我们走访日本大妈经常出现的商店街、公民馆、厨房与旅途，记录她们真实、可借鉴的生活方式。所有内容以观察手记与访谈为基础，持续更新。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <a href="#stories">日本大妈日常图鉴</a>
+        <a href="#kitchen">厨房手记</a>
+        <a href="#community">社区观察</a>
+        <a href="#travel">旅途见闻</a>
+        <a href="#faq">常见问答</a>
+        <a href="#subscribe">订阅周报</a>
+      </div>
+      <div>
+        <h4>关于与反馈</h4>
+        <a href="#top">日本大妈生活观察简介</a>
+        <a href="#" id="reportLink">内容纠错与反馈</a>
+        <a href="#" id="contributeLink">投稿线索入口</a>
+        <a href="#" id="copyLink">复制本页链接</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本大妈社区观察站 · 内容更新于 2026 年 12 月 3 日</span>
+      <span>日本大妈 · 日本大妈生活观察 · 日本大妈日常图鉴</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var okTag = (activeFilter === 'all') || (tag === activeFilter);
+      var okText = !q || text.indexOf(q) !== -1;
+      var show = okTag && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = on ? n + 1 : n - 1;
+      btn.querySelector('.heart').textContent = on ? '♥' : '♡';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      subMsg.style.color = '#c2413f';
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.style.color = '#2f6f63';
+    subMsg.textContent = '订阅成功，周报将在每周四发送至 ' + v;
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注日本大妈观察周报');
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 反馈 / 投稿 / 复制链接 */
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容纠错与反馈', '如发现页面中的信息有误或希望补充新的日本大妈观察线索，请发送邮件至 feedback@ribendama.example，我们会在三个工作日内回复。');
+  });
+  document.getElementById('contributeLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('投稿线索入口', '欢迎分享你身边的日本大妈故事。可提交人物简述、场景描述与可公开的照片说明，我们将安排联系并确认授权后再行发布。');
+  });
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  highlight();
+})();
+</script>
+</body>
+</html>
